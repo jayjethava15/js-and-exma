@@ -1,0 +1,97 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    margin: 0;
+}
+
+.container {
+    width: 450px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+}
+
+form input,
+form select,
+form button {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.controls input,
+.controls select {
+    flex: 1;
+}
+
+.task {
+    background: #f9f9f9;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    border-left: 6px solid;
+}
+
+.low {
+    border-color: green;
+}
+
+.medium {
+    border-color: orange;
+}
+
+.high {
+    border-color: red;
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 5px;
+    color: white;
+    font-size: 12px;
+}
+
+.badge.low {
+    background: green;
+}
+
+.badge.medium {
+    background: orange;
+}
+
+.badge.high {
+    background: red;
+}
+
+.actions {
+    margin-top: 8px;
+}
+
+.actions button {
+    padding: 5px 10px;
+    margin-right: 5px;
+}
